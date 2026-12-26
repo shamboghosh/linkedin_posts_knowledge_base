@@ -1,7 +1,7 @@
 # LinkedIn Knowledge Base — Part 3: Interview Prep, System Design, Backend & FDE Careers
 
-> Source: Shambo Ghosh's LinkedIn saved posts (knowledge posts only). Captured 18 Dec 2026.
-> 15 posts in this file. Short links (lnkd.in) are kept as they appeared in the post.
+> Source: Shambo Ghosh's LinkedIn saved posts (knowledge posts only). Topics 1–15 captured 18 Dec 2026, topics 16–20 captured 27 Dec 2026.
+> 20 posts in this file. Short links (lnkd.in) are kept as they appeared in the post.
 
 ## Contents
 1. [System design: an AI coding assistant like Cursor](#1-system-design-an-ai-coding-assistant-like-cursor)
@@ -19,6 +19,11 @@
 13. [Forward Deployed Engineering: 7 resources to break in](#13-forward-deployed-engineering-7-resources-to-break-in)
 14. [Forward Deployed Engineering: 6 prep resources](#14-forward-deployed-engineering-6-prep-resources)
 15. [Anthropic's Claude FDE learning path](#15-anthropics-claude-fde-learning-path)
+16. [32 DSA and system design questions for big tech loops](#16-32-dsa-and-system-design-questions-for-big-tech-loops)
+17. [AI system design interview: 10 core questions](#17-ai-system-design-interview-10-core-questions)
+18. [Sprinklr software engineer interview questions](#18-sprinklr-software-engineer-interview-questions)
+19. [12 FDE coding and debugging challenges](#19-12-fde-coding-and-debugging-challenges)
+20. [7 GenAI system design challenges for FDE interviews](#20-7-genai-system-design-challenges-for-fde-interviews)
 
 ---
 
@@ -356,3 +361,167 @@ Anthropic launched a *Claude Forward Deployed Engineer* learning path on Skillja
 
 ### Resources
 - Link was in the post's comments (Anthropic Academy on Skilljar).
+
+---
+
+## 16. 32 DSA and system design questions for big tech loops
+
+**Source:** Adnan Khan — [post](https://www.linkedin.com/feed/update/urn:li:activity:7541451772171644928/)
+
+### Overview
+DSA and system design make up most software engineer interview rounds at big tech companies. The post lists 32 questions to practise and what changed in 2026.
+
+### Details
+**Share of rounds that are DSA + design (per the post):** Google 80%, Meta 75%, Amazon 75%, Microsoft 75%, Uber 60%.
+
+**DSA (16)**
+1. LRU and LFU cache
+2. Median from a data stream
+3. Word Ladder
+4. Merge K sorted lists
+5. Detect a cycle in a directed graph
+6. Maximum subarray (Kadane and variations)
+7. Kth largest element in a stream
+8. Task Scheduler (greedy with a heap)
+9. Two Sum variations (hash map, sorted array, k-sum)
+10. Binary search on the answer (capacity, days, weights)
+11. Longest increasing subsequence (DP, then patience sorting)
+12. Copy a linked list with random pointers
+13. Serialize and deserialize a binary tree
+14. Trapping rain water (two pointers or a stack)
+15. Top K frequent elements (heap or bucket sort)
+16. Word Break (DP, with a trie for big dictionaries)
+
+**System design (16):** API rate limiter; seat booking (BookMyShow); distributed cache; real-time leaderboard; payment system; flash sale; distributed job scheduler; news feed; food delivery; notification system; URL shortener; ride hailing; chat app; web crawler; ad click aggregation; nearby search.
+
+**What changed in 2026**
+- Meta runs an AI-enabled coding round in most loops, replacing one of the two coding rounds.
+- Google is piloting Gemini in a code comprehension round for some US roles: read, debug and fix existing code.
+- Advice: solve the DSA questions without AI first, so you know what to check when AI writes the code.
+
+### Resources
+- Author's detailed guide: https://lnkd.in/dst_Ggbs
+
+---
+
+## 17. AI system design interview: 10 core questions
+
+**Source:** Naresh Edagotti — [post](https://www.linkedin.com/feed/update/urn:li:activity:7541804976474394625/)
+
+### Overview
+An AI engineer interview with no coding round, only "design an AI system for me". The interviewer cared about reasoning, not which framework the candidate preferred.
+
+### Details
+1. Design a production-ready RAG system.
+2. When would you choose RAG over fine-tuning?
+3. How would you reduce latency without hurting quality?
+4. What happens if your LLM provider goes down?
+5. How do you evaluate an AI system?
+6. Where would you add caching?
+7. How do you prevent hallucinations?
+8. What would you monitor in production?
+9. How would you scale to millions of documents?
+10. Draw the complete architecture from user query to final response.
+
+- Takeaway: learning LangChain and designing an AI system from scratch are different skills.
+
+### Use cases
+- A checklist for whiteboard practice or for reviewing a real RAG design.
+
+### Resources
+- Author's AI Engineer Interview Kit (course): https://lnkd.in/dea5Bxqq
+
+---
+
+## 18. Sprinklr software engineer interview questions
+
+**Source:** Rajat Gajbhiye — [post](https://www.linkedin.com/feed/update/urn:li:activity:7540073306473840640/)
+
+### Overview
+Questions candidates report from Sprinklr's software engineer loop, where every round is eliminatory and DSA is only part of it. The post cites pay of ₹38 LPA, and over ₹49 LPA at senior level.
+
+### Details
+**DSA / coding**
+1. LRU cache with every operation in O(1)
+2. Maximal rectangle in a binary matrix
+3. A hard-to-recognise variant of longest increasing subsequence
+4. DP, heaps and hash maps, LeetCode medium to hard
+5. Math plus manipulation: reason about the equation, not brute force
+6. Flatten a binary tree to a linked list
+
+**Scale and project**
+
+7. Your application needs a million database connections at once. Handle it.
+8. Input size grows very large. Keep the running time under control.
+9. Deep project discussion: how would you scale what you built?
+10. Follow-ups that push until you find the real bottleneck
+
+**System design**
+
+11. T9 predictive text: a modified trie to search contacts, then the production schema
+12. Scalable alert aggregation and notification for a social media pipeline: monitoring failures, deduplication, escalation, auto recovery
+
+- Takeaway: the scale questions right after the LRU cache are what eliminate people.
+
+### Resources
+- Author's Java backend guide (paid): https://lnkd.in/gb9V8EZD
+
+---
+
+## 19. 12 FDE coding and debugging challenges
+
+**Source:** Tobias Weissmann — [post](https://www.linkedin.com/feed/update/urn:li:activity:7541174495584223233/)
+
+### Overview
+Practice challenges for Google-style Forward Deployed Engineer interviews, where the model works but the application still fails. The author notes they are representative, not official Google questions.
+
+### Details
+| # | Challenge | What to solve |
+|---|-----------|---------------|
+| 1 | Broken RAG retrieval | Relevant documents exist but irrelevant ones are returned |
+| 2 | Duplicate tool execution | An agent retries and pays twice; add idempotency |
+| 3 | Async Python pipeline | Process thousands of documents with rate limits, timeouts and controlled retries |
+| 4 | Enterprise API integration | Handle partial failures from an unreliable API without losing data |
+| 5 | Document-level access control | RAG exposes confidential documents; fix authorization |
+| 6 | LRU cache debugging | Stale embeddings under concurrency; safe invalidation |
+| 7 | Streaming LLM responses | Recover from dropped connections without missing or duplicate output |
+| 8 | Data reconciliation | Two systems disagree on customer records; write a deterministic algorithm |
+| 9 | Workflow state | An agent crashes after 3 of 5 steps; resume without repeating work |
+| 10 | Latency regression | p99 jumps from 800 ms to 8 s; find the bottleneck |
+| 11 | Structured output validation | Valid JSON with wrong business data; add schema and business rules |
+| 12 | Evaluation regression | A better prompt causes critical failures; detect regressions automatically |
+
+- Takeaway: practise debugging, integration and production engineering, not only algorithms and system design.
+
+### Use cases
+- FDE interview practice; a failure-mode checklist for production AI apps.
+
+### Resources
+- Medium article: https://lnkd.in/eGDuahzv
+- Google FDE interview bundle: https://lnkd.in/e-ZDx2e2
+
+---
+
+## 20. 7 GenAI system design challenges for FDE interviews
+
+**Source:** Tobias Weissmann — [post](https://www.linkedin.com/feed/update/urn:li:activity:7539770099373830144/)
+
+### Overview
+Seven enterprise GenAI systems to practise designing for Forward Deployed Engineer interviews. Knowing RAG, vector databases and LangChain is no longer enough.
+
+### Details
+1. **Invoice processing:** extract data from inconsistent documents; prevent wrong or duplicate payments.
+2. **Personalized AI tutoring:** adapt to the learner; detect hallucinations and wrong explanations.
+3. **Enterprise IT helpdesk agent:** integrate with existing systems; enforce identity and access controls.
+4. **Reliable tool execution:** recover from partial failures; prevent unintended operations.
+5. **Enterprise AI guardrails:** defend against prompt injection; enforce authorization and human approval.
+6. **Production GenAI evaluation:** measure reliability beyond accuracy; catch regressions before customers do.
+7. **Mobile AI with poor connectivity:** work offline; synchronize safely after reconnecting.
+
+- The hard part is staying reliable when data is incomplete, APIs fail, requirements change, AI decisions are wrong, or security and business constraints conflict.
+
+### Use cases
+- Timed 45-minute design practice alongside topic 19.
+
+### Resources
+- Google interview preparation bundle: https://lnkd.in/e-ZDx2e2
